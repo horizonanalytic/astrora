@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796623282691,
+  "lastUpdate": 1797250496311,
   "repoUrl": "https://github.com/horizonanalytic/astrora",
   "entries": {
     "Benchmark": [
@@ -49206,6 +49206,840 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.000041508753477817265",
             "extra": "mean: 736.3720855584886 usec\nrounds: 1461"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Joe Howarth",
+            "username": "JoeHowarth",
+            "email": "josephehowarth@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "f9dfb0553351970c1eee00f13e9120c571a99926",
+          "message": "Add Rust flags for macOS target configurations (#2)\n\nAdded target-specific Rust flags to prevent link errors on macOS.",
+          "timestamp": "2026-01-05T04:54:01Z",
+          "url": "https://github.com/horizonanalytic/astrora/commit/f9dfb0553351970c1eee00f13e9120c571a99926"
+        },
+        "date": 1797250495247,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_rust_vs_numpy[tiny]",
+            "value": 7144183.405146033,
+            "unit": "iter/sec",
+            "range": "stddev: 1.4518542839826793e-8",
+            "extra": "mean: 139.97401008484755 nsec\nrounds: 74173"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_rust_vs_numpy[small]",
+            "value": 6509970.383047316,
+            "unit": "iter/sec",
+            "range": "stddev: 1.4266780243164595e-8",
+            "extra": "mean: 153.61052987340642 nsec\nrounds: 67318"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_rust_vs_numpy[medium]",
+            "value": 3822803.106443177,
+            "unit": "iter/sec",
+            "range": "stddev: 3.249403766047592e-8",
+            "extra": "mean: 261.5881519805593 nsec\nrounds: 197590"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_rust_vs_numpy[large]",
+            "value": 710162.7584271486,
+            "unit": "iter/sec",
+            "range": "stddev: 1.08636571243336e-7",
+            "extra": "mean: 1.408127908896238 usec\nrounds: 72622"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_rust_vs_numpy[very_large]",
+            "value": 79579.99551413734,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000001022961622229728",
+            "extra": "mean: 12.565972057919387 usec\nrounds: 81633"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_numpy_baseline[tiny]",
+            "value": 491484.32361605135,
+            "unit": "iter/sec",
+            "range": "stddev: 1.763569058222945e-7",
+            "extra": "mean: 2.034652891149384 usec\nrounds: 51502"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_numpy_baseline[small]",
+            "value": 490447.68010829383,
+            "unit": "iter/sec",
+            "range": "stddev: 1.793181388188145e-7",
+            "extra": "mean: 2.0389534716102427 usec\nrounds: 52022"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_numpy_baseline[medium]",
+            "value": 433870.02099442494,
+            "unit": "iter/sec",
+            "range": "stddev: 2.046979517137858e-7",
+            "extra": "mean: 2.3048377431287035 usec\nrounds: 46631"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_numpy_baseline[large]",
+            "value": 220627.14465670846,
+            "unit": "iter/sec",
+            "range": "stddev: 5.7537342026895e-7",
+            "extra": "mean: 4.532533843720729 usec\nrounds: 118737"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_sum_array_numpy_baseline[very_large]",
+            "value": 38734.737932065465,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00000168317766572691",
+            "extra": "mean: 25.816619742047568 usec\nrounds: 41080"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_dot_product_rust_vs_numpy[tiny]",
+            "value": 4975691.445816523,
+            "unit": "iter/sec",
+            "range": "stddev: 1.6468949838056116e-8",
+            "extra": "mean: 200.97709250858045 nsec\nrounds: 51412"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_dot_product_rust_vs_numpy[small]",
+            "value": 4436182.158478553,
+            "unit": "iter/sec",
+            "range": "stddev: 1.6405488543873003e-8",
+            "extra": "mean: 225.41905726046443 nsec\nrounds: 45686"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_dot_product_rust_vs_numpy[medium]",
+            "value": 2765120.2388737747,
+            "unit": "iter/sec",
+            "range": "stddev: 4.894518302362853e-8",
+            "extra": "mean: 361.6479261701866 nsec\nrounds: 192382"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_dot_product_rust_vs_numpy[large]",
+            "value": 376889.5172873716,
+            "unit": "iter/sec",
+            "range": "stddev: 3.2138802760228345e-7",
+            "extra": "mean: 2.6532974628676596 usec\nrounds: 198571"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_dot_product_numpy_baseline[tiny]",
+            "value": 1834694.5171315745,
+            "unit": "iter/sec",
+            "range": "stddev: 1.374065814752315e-7",
+            "extra": "mean: 545.0498656111058 nsec\nrounds: 194591"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_dot_product_numpy_baseline[small]",
+            "value": 1859206.8315679806,
+            "unit": "iter/sec",
+            "range": "stddev: 8.07435917026176e-8",
+            "extra": "mean: 537.8637723467423 nsec\nrounds: 193874"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_dot_product_numpy_baseline[medium]",
+            "value": 1611817.8641061585,
+            "unit": "iter/sec",
+            "range": "stddev: 8.595334507622092e-8",
+            "extra": "mean: 620.4174939794082 nsec\nrounds: 167309"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_dot_product_numpy_baseline[large]",
+            "value": 384226.77838851244,
+            "unit": "iter/sec",
+            "range": "stddev: 2.095835087508771e-7",
+            "extra": "mean: 2.602629635014268 usec\nrounds: 40631"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_vector_magnitude_rust",
+            "value": 3305954.118992186,
+            "unit": "iter/sec",
+            "range": "stddev: 4.161297867804479e-8",
+            "extra": "mean: 302.4845366894712 nsec\nrounds: 190767"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestReadOnlyOperationsOverhead::test_vector_magnitude_numpy_baseline",
+            "value": 862067.5933271892,
+            "unit": "iter/sec",
+            "range": "stddev: 1.54977898837432e-7",
+            "extra": "mean: 1.1600018464218689 usec\nrounds: 89254"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_rust[tiny]",
+            "value": 3829219.4211533577,
+            "unit": "iter/sec",
+            "range": "stddev: 3.582209525633192e-8",
+            "extra": "mean: 261.14982977361234 nsec\nrounds: 199442"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_rust[small]",
+            "value": 3550125.0554321767,
+            "unit": "iter/sec",
+            "range": "stddev: 3.895168400102043e-8",
+            "extra": "mean: 281.6802181291761 nsec\nrounds: 197006"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_rust[medium]",
+            "value": 2268271.336459357,
+            "unit": "iter/sec",
+            "range": "stddev: 1.1739641047573376e-7",
+            "extra": "mean: 440.8643639437554 nsec\nrounds: 184061"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_rust[large]",
+            "value": 387519.5466311944,
+            "unit": "iter/sec",
+            "range": "stddev: 1.7058524310555865e-7",
+            "extra": "mean: 2.580514992581001 usec\nrounds: 41087"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_rust[very_large]",
+            "value": 40129.880311376255,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002204607591975798",
+            "extra": "mean: 24.919087528813638 usec\nrounds: 43757"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_numpy_baseline[tiny]",
+            "value": 1628268.564868573,
+            "unit": "iter/sec",
+            "range": "stddev: 8.53262962368717e-8",
+            "extra": "mean: 614.1493004139315 nsec\nrounds: 167814"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_numpy_baseline[small]",
+            "value": 1601921.892226227,
+            "unit": "iter/sec",
+            "range": "stddev: 1.6149324117868462e-7",
+            "extra": "mean: 624.2501615420734 nsec\nrounds: 165591"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_numpy_baseline[medium]",
+            "value": 1245146.5941282732,
+            "unit": "iter/sec",
+            "range": "stddev: 1.1172309168640926e-7",
+            "extra": "mean: 803.1182872086662 nsec\nrounds: 128784"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_numpy_baseline[large]",
+            "value": 336867.1341336396,
+            "unit": "iter/sec",
+            "range": "stddev: 4.662904879544534e-7",
+            "extra": "mean: 2.9685294250263277 usec\nrounds: 177400"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_multiply_scalar_numpy_baseline[very_large]",
+            "value": 34051.3308569497,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000032209479453096533",
+            "extra": "mean: 29.367427787213934 usec\nrounds: 38802"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_normalize_vector_rust[tiny]",
+            "value": 3740205.97306333,
+            "unit": "iter/sec",
+            "range": "stddev: 3.9725887685132335e-8",
+            "extra": "mean: 267.36495455114584 nsec\nrounds: 195275"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_normalize_vector_rust[small]",
+            "value": 2909801.996355577,
+            "unit": "iter/sec",
+            "range": "stddev: 4.597997363692946e-8",
+            "extra": "mean: 343.6659955737415 nsec\nrounds: 187723"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_normalize_vector_rust[medium]",
+            "value": 882875.2598709947,
+            "unit": "iter/sec",
+            "range": "stddev: 1.0969060766662293e-7",
+            "extra": "mean: 1.1326628408934203 usec\nrounds: 90901"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_normalize_vector_rust[large]",
+            "value": 103725.57725192627,
+            "unit": "iter/sec",
+            "range": "stddev: 9.033966539382728e-7",
+            "extra": "mean: 9.640823666579587 usec\nrounds: 109758"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_normalize_vector_numpy_baseline[tiny]",
+            "value": 597969.5687770601,
+            "unit": "iter/sec",
+            "range": "stddev: 1.7831974811059387e-7",
+            "extra": "mean: 1.6723259045525705 usec\nrounds: 62213"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_normalize_vector_numpy_baseline[small]",
+            "value": 592370.1797323007,
+            "unit": "iter/sec",
+            "range": "stddev: 1.7188893547611842e-7",
+            "extra": "mean: 1.6881335931729544 usec\nrounds: 61962"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_normalize_vector_numpy_baseline[medium]",
+            "value": 377741.4307493972,
+            "unit": "iter/sec",
+            "range": "stddev: 3.6285530575495657e-7",
+            "extra": "mean: 2.6473135287704945 usec\nrounds: 135962"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestArrayReturnOverhead::test_normalize_vector_numpy_baseline[large]",
+            "value": 95704.46561695846,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000010323984294201973",
+            "extra": "mean: 10.448833223752976 usec\nrounds: 101927"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_rust[tiny]",
+            "value": 3177124.697829664,
+            "unit": "iter/sec",
+            "range": "stddev: 7.491713866802899e-7",
+            "extra": "mean: 314.75000042746615 nsec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_rust[small]",
+            "value": 3628052.10587812,
+            "unit": "iter/sec",
+            "range": "stddev: 2.1313696883034666e-7",
+            "extra": "mean: 275.6299994643996 nsec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_rust[medium]",
+            "value": 2335193.7011561147,
+            "unit": "iter/sec",
+            "range": "stddev: 1.9437861806051623e-7",
+            "extra": "mean: 428.2300005797879 nsec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_rust[large]",
+            "value": 444620.3165296959,
+            "unit": "iter/sec",
+            "range": "stddev: 6.856652014042854e-7",
+            "extra": "mean: 2.2491099997523634 usec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_rust[very_large]",
+            "value": 52416.890399720876,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000021267384636484687",
+            "extra": "mean: 19.07781999989311 usec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_numpy_baseline[tiny]",
+            "value": 1002777.6944457793,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000017666428461189992",
+            "extra": "mean: 997.2299997684785 nsec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_numpy_baseline[small]",
+            "value": 1214638.8253422847,
+            "unit": "iter/sec",
+            "range": "stddev: 4.5242619312319013e-7",
+            "extra": "mean: 823.2900012217215 nsec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_numpy_baseline[medium]",
+            "value": 1008064.5156126614,
+            "unit": "iter/sec",
+            "range": "stddev: 4.908276048228718e-7",
+            "extra": "mean: 992.0000005081421 nsec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_numpy_baseline[large]",
+            "value": 355682.020553439,
+            "unit": "iter/sec",
+            "range": "stddev: 6.824991892920502e-7",
+            "extra": "mean: 2.811499997790179 usec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestInPlaceOperationsOverhead::test_multiply_scalar_inplace_numpy_baseline[very_large]",
+            "value": 47365.619008919995,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000014650580814869008",
+            "extra": "mean: 21.112359997061958 usec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_batch_normalize_rust[10]",
+            "value": 2265169.462415968,
+            "unit": "iter/sec",
+            "range": "stddev: 5.991883129510086e-8",
+            "extra": "mean: 441.4680740633954 nsec\nrounds: 188965"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_batch_normalize_rust[100]",
+            "value": 587351.8081147617,
+            "unit": "iter/sec",
+            "range": "stddev: 1.5489324144266464e-7",
+            "extra": "mean: 1.7025571151466008 usec\nrounds: 61847"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_batch_normalize_rust[1000]",
+            "value": 70251.55606353271,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000013918443829252139",
+            "extra": "mean: 14.234560144057733 usec\nrounds: 75793"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_batch_normalize_rust[10000]",
+            "value": 6998.553526855783,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000005354277245589369",
+            "extra": "mean: 142.88666881844463 usec\nrounds: 7591"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_batch_normalize_numpy_baseline[10]",
+            "value": 253812.5615386976,
+            "unit": "iter/sec",
+            "range": "stddev: 5.879128993874171e-7",
+            "extra": "mean: 3.9399153215178226 usec\nrounds: 139451"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_batch_normalize_numpy_baseline[100]",
+            "value": 163133.71270177982,
+            "unit": "iter/sec",
+            "range": "stddev: 9.229929229680954e-7",
+            "extra": "mean: 6.129940791748374 usec\nrounds: 183184"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_batch_normalize_numpy_baseline[1000]",
+            "value": 35805.44833966732,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000026863037397331855",
+            "extra": "mean: 27.928710472035704 usec\nrounds: 38321"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_batch_normalize_numpy_baseline[10000]",
+            "value": 4379.279708393353,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000005381857406151176",
+            "extra": "mean: 228.34805415223747 usec\nrounds: 4672"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_sequential_normalize_rust[10]",
+            "value": 161445.7858340226,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000010732302164574874",
+            "extra": "mean: 6.194029747100794 usec\nrounds: 166806"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_sequential_normalize_rust[100]",
+            "value": 18820.440724695043,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002585725411427103",
+            "extra": "mean: 53.1337185259355 usec\nrounds: 20080"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBatchOperationsScaling::test_sequential_normalize_rust[1000]",
+            "value": 1956.0213594607637,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000007912313424570702",
+            "extra": "mean: 511.24186101714156 usec\nrounds: 2065"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_multiply_rust[10]",
+            "value": 1643479.754082929,
+            "unit": "iter/sec",
+            "range": "stddev: 9.08811820915877e-8",
+            "extra": "mean: 608.4650556331299 nsec\nrounds: 176243"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_multiply_rust[50]",
+            "value": 146928.91601958036,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000012329307899808776",
+            "extra": "mean: 6.806012234288422 usec\nrounds: 163720"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_multiply_rust[100]",
+            "value": 27181.673877272635,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000004096322421739319",
+            "extra": "mean: 36.78949296923646 usec\nrounds: 29371"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_multiply_rust[200]",
+            "value": 4059.716123329494,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000011577107898850673",
+            "extra": "mean: 246.32264168753508 usec\nrounds: 4337"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_multiply_numpy_baseline[10]",
+            "value": 1109765.4581400712,
+            "unit": "iter/sec",
+            "range": "stddev: 1.088736078399656e-7",
+            "extra": "mean: 901.0913005672099 nsec\nrounds: 114996"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_multiply_numpy_baseline[50]",
+            "value": 216623.91938974918,
+            "unit": "iter/sec",
+            "range": "stddev: 7.090966333914351e-7",
+            "extra": "mean: 4.6162953879566855 usec\nrounds: 117454"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_multiply_numpy_baseline[100]",
+            "value": 38553.45595551971,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002258539317210011",
+            "extra": "mean: 25.93801191659005 usec\nrounds: 41119"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_multiply_numpy_baseline[200]",
+            "value": 5946.513794021298,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000721230307481435",
+            "extra": "mean: 168.1657580623815 usec\nrounds: 6419"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_vector_multiply_rust[10]",
+            "value": 2629317.7924407613,
+            "unit": "iter/sec",
+            "range": "stddev: 5.785794027852995e-8",
+            "extra": "mean: 380.32679156357125 nsec\nrounds: 197864"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_vector_multiply_rust[50]",
+            "value": 1139496.3094212685,
+            "unit": "iter/sec",
+            "range": "stddev: 9.691838872716624e-8",
+            "extra": "mean: 877.5807273196652 nsec\nrounds: 118022"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_vector_multiply_rust[100]",
+            "value": 387502.131790619,
+            "unit": "iter/sec",
+            "range": "stddev: 3.554455464608621e-7",
+            "extra": "mean: 2.5806309642196767 usec\nrounds: 42449"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_vector_multiply_rust[200]",
+            "value": 112878.4045023347,
+            "unit": "iter/sec",
+            "range": "stddev: 8.959840296816009e-7",
+            "extra": "mean: 8.85909049130223 usec\nrounds: 120730"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_vector_multiply_numpy_baseline[10]",
+            "value": 1200788.0297563206,
+            "unit": "iter/sec",
+            "range": "stddev: 9.697057454042754e-8",
+            "extra": "mean: 832.7864495808876 nsec\nrounds: 124070"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_vector_multiply_numpy_baseline[50]",
+            "value": 975792.4155246582,
+            "unit": "iter/sec",
+            "range": "stddev: 1.1831897348530273e-7",
+            "extra": "mean: 1.0248081293625486 usec\nrounds: 101041"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_vector_multiply_numpy_baseline[100]",
+            "value": 542262.4611162654,
+            "unit": "iter/sec",
+            "range": "stddev: 2.62729116357273e-7",
+            "extra": "mean: 1.844125440550438 usec\nrounds: 60093"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestMatrixOperationsOverhead::test_matrix_vector_multiply_numpy_baseline[200]",
+            "value": 155185.32472576693,
+            "unit": "iter/sec",
+            "range": "stddev: 9.298998947871369e-7",
+            "extra": "mean: 6.443908286863676 usec\nrounds: 167337"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBoundaryCrossingOverhead::test_minimal_rust_call",
+            "value": 7021821.5546018295,
+            "unit": "iter/sec",
+            "range": "stddev: 1.2005858962580003e-8",
+            "extra": "mean: 142.41318897439874 nsec\nrounds: 72412"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBoundaryCrossingOverhead::test_minimal_numpy_call",
+            "value": 493145.85789500194,
+            "unit": "iter/sec",
+            "range": "stddev: 1.9453872322280534e-7",
+            "extra": "mean: 2.0277976261800403 usec\nrounds: 51520"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBoundaryCrossingOverhead::test_repeated_tiny_calls_rust",
+            "value": 67629.84276690439,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000013690608101481434",
+            "extra": "mean: 14.786371801079568 usec\nrounds: 72407"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBoundaryCrossingOverhead::test_repeated_tiny_calls_numpy",
+            "value": 4992.910402290287,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000007698858029392225",
+            "extra": "mean: 200.28398657850784 usec\nrounds: 5290"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBoundaryCrossingOverhead::test_single_large_call_rust",
+            "value": 5585071.951397029,
+            "unit": "iter/sec",
+            "range": "stddev: 1.5030610776113074e-8",
+            "extra": "mean: 179.04872286378753 nsec\nrounds: 57535"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestBoundaryCrossingOverhead::test_single_large_call_numpy",
+            "value": 465348.8943251161,
+            "unit": "iter/sec",
+            "range": "stddev: 4.736198069683476e-7",
+            "extra": "mean: 2.148925273477382 usec\nrounds: 50460"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestCrossProductOperations::test_cross_product_rust",
+            "value": 3159814.2823185255,
+            "unit": "iter/sec",
+            "range": "stddev: 4.3214936338891364e-8",
+            "extra": "mean: 316.47429584571955 nsec\nrounds: 195734"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestCrossProductOperations::test_cross_product_numpy_baseline",
+            "value": 56856.94178669341,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000019946200731531395",
+            "extra": "mean: 17.58800189696514 usec\nrounds: 64313"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestCrossProductOperations::test_batch_cross_product_simulation[10]",
+            "value": 129895.77788067494,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000010690359449754177",
+            "extra": "mean: 7.698479629712226 usec\nrounds: 141824"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestCrossProductOperations::test_batch_cross_product_simulation[100]",
+            "value": 14853.146272527252,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000004626322356762351",
+            "extra": "mean: 67.3258030084592 usec\nrounds: 15823"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestCrossProductOperations::test_batch_cross_product_simulation[1000]",
+            "value": 1560.5319180222552,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000013470961852205883",
+            "extra": "mean: 640.8071430332247 usec\nrounds: 1629"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestCrossProductOperations::test_batch_cross_product_numpy_baseline[10]",
+            "value": 60517.895942699484,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000001953140759568233",
+            "extra": "mean: 16.524037797791845 usec\nrounds: 66353"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestCrossProductOperations::test_batch_cross_product_numpy_baseline[100]",
+            "value": 57612.2811988396,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000022986977220761967",
+            "extra": "mean: 17.3574102464136 usec\nrounds: 67106"
+          },
+          {
+            "name": "tests/benchmark_numpy_overhead.py::TestCrossProductOperations::test_batch_cross_product_numpy_baseline[1000]",
+            "value": 39146.825725284805,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002538325437571231",
+            "extra": "mean: 25.544855335591187 usec\nrounds: 42692"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_batch_mean_to_eccentric_small",
+            "value": 83319.38250018946,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000003996144917148872",
+            "extra": "mean: 12.002009256342317 usec\nrounds: 139471"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_sequential_mean_to_eccentric_small",
+            "value": 271276.5220024737,
+            "unit": "iter/sec",
+            "range": "stddev: 5.019203270473347e-7",
+            "extra": "mean: 3.6862755118590074 usec\nrounds: 142796"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_batch_mean_to_eccentric_medium",
+            "value": 35356.2932611796,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000016536121419050418",
+            "extra": "mean: 28.283507906581857 usec\nrounds: 48377"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_sequential_mean_to_eccentric_medium",
+            "value": 34535.94266934213,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002189536630886769",
+            "extra": "mean: 28.95534109418444 usec\nrounds: 36594"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_batch_mean_to_eccentric_large",
+            "value": 9649.627887052531,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00001694703607977244",
+            "extra": "mean: 103.63093911027994 usec\nrounds: 13894"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_sequential_mean_to_eccentric_large",
+            "value": 3262.4366719493805,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000007136241769703589",
+            "extra": "mean: 306.5193597773278 usec\nrounds: 3416"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_batch_mean_to_true_medium",
+            "value": 18385.056330882995,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000009286723148995447",
+            "extra": "mean: 54.392000873024905 usec\nrounds: 24051"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_sequential_mean_to_true_medium",
+            "value": 29828.28416534167,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000021994744698237445",
+            "extra": "mean: 33.52522707832885 usec\nrounds: 31597"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_batch_variable_eccentricities",
+            "value": 35852.5477937095,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000006883179661613593",
+            "extra": "mean: 27.89202055468579 usec\nrounds: 48845"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchEllipticalBenchmark::test_benchmark_sequential_variable_eccentricities",
+            "value": 26524.594739674507,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000024956448042182188",
+            "extra": "mean: 37.70085876200917 usec\nrounds: 28321"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchHyperbolicBenchmark::test_benchmark_batch_mean_to_hyperbolic_medium",
+            "value": 31079.58453662,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000012805599881708491",
+            "extra": "mean: 32.175462282056394 usec\nrounds: 41691"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchHyperbolicBenchmark::test_benchmark_sequential_mean_to_hyperbolic_medium",
+            "value": 24408.981777270285,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000025590619230453915",
+            "extra": "mean: 40.96852581254343 usec\nrounds: 26673"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchHyperbolicBenchmark::test_benchmark_batch_mean_to_true_hyperbolic",
+            "value": 16992.64937855213,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000008687895948963",
+            "extra": "mean: 58.84897509049913 usec\nrounds: 22321"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchHyperbolicBenchmark::test_benchmark_sequential_mean_to_true_hyperbolic",
+            "value": 22225.587861460102,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000026648186528727254",
+            "extra": "mean: 44.993185612607924 usec\nrounds: 23479"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchParabolicBenchmark::test_benchmark_batch_mean_to_true_parabolic",
+            "value": 40298.11506042653,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000005377958018911992",
+            "extra": "mean: 24.815056448682835 usec\nrounds: 56671"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchParabolicBenchmark::test_benchmark_sequential_mean_to_true_parabolic",
+            "value": 54635.43775132469,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000017102344971542162",
+            "extra": "mean: 18.30313878972726 usec\nrounds: 58059"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchLargeScaleBenchmark::test_benchmark_batch_constellation_analysis",
+            "value": 5622.404508866378,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000015856459796578994",
+            "extra": "mean: 177.8598459828046 usec\nrounds: 7181"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchLargeScaleBenchmark::test_benchmark_sequential_constellation_analysis",
+            "value": 1045.0013638365747,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000028472348367863868",
+            "extra": "mean: 956.936550138692 usec\nrounds: 1087"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchLargeScaleBenchmark::test_benchmark_batch_propagation_grid",
+            "value": 1112.9621238535415,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00005800554773879418",
+            "extra": "mean: 898.5031732594643 usec\nrounds: 1264"
+          },
+          {
+            "name": "tests/benchmark_batch_anomaly.py::TestBatchLargeScaleBenchmark::test_benchmark_sequential_propagation_grid",
+            "value": 282.77974336139613,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00006068237720241419",
+            "extra": "mean: 3.536321195121771 msec\nrounds: 287"
+          },
+          {
+            "name": "tests/benchmark_parallel_batch.py::TestParallelBatchPerformance::test_batch_propagation_small",
+            "value": 77193.72674780307,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000032045199966483",
+            "extra": "mean: 12.95442054853842 usec\nrounds: 120193"
+          },
+          {
+            "name": "tests/benchmark_parallel_batch.py::TestParallelBatchPerformance::test_batch_propagation_medium",
+            "value": 28586.66769723793,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000013938882266690137",
+            "extra": "mean: 34.981342022477875 usec\nrounds: 41278"
+          },
+          {
+            "name": "tests/benchmark_parallel_batch.py::TestParallelBatchPerformance::test_batch_propagation_large",
+            "value": 7528.7915469948475,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00001989961744593142",
+            "extra": "mean: 132.82344102077772 usec\nrounds: 9283"
+          },
+          {
+            "name": "tests/benchmark_parallel_batch.py::TestParallelBatchPerformance::test_batch_propagation_very_large",
+            "value": 2047.8346777784698,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00004522942329957018",
+            "extra": "mean: 488.3206690712061 usec\nrounds: 2218"
+          },
+          {
+            "name": "tests/benchmark_parallel_batch.py::TestParallelBatchPerformance::test_batch_anomaly_conversion_small",
+            "value": 35592.144283792455,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000005711123265135835",
+            "extra": "mean: 28.09608749690781 usec\nrounds: 49796"
+          },
+          {
+            "name": "tests/benchmark_parallel_batch.py::TestParallelBatchPerformance::test_batch_anomaly_conversion_large",
+            "value": 1871.447978045552,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00004415810367278332",
+            "extra": "mean: 534.3456039020388 usec\nrounds: 2050"
+          },
+          {
+            "name": "tests/benchmark_parallel_batch.py::TestParallelBatchPerformance::test_batch_mean_to_true_large",
+            "value": 1298.3128508321752,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00005114934406719635",
+            "extra": "mean: 770.2303796492758 usec\nrounds: 1425"
           }
         ]
       }
